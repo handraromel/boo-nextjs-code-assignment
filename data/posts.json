@@ -1,0 +1,174 @@
+[
+  {
+    "id": "1",
+    "user": {
+      "id": "u1",
+      "name": "Phoebe",
+      "avatar": "/avatars/phoebe.jpg",
+      "personalityType": "INFJ",
+      "zodiacSign": "Aquarius",
+      "enneagramType": "2w1",
+      "isVerified": true
+    },
+    "content": "A healthy relationship requires both adventure and peace. 💕",
+    "likesCount": 292,
+    "commentsCount": 19,
+    "createdAt": "1mo",
+    "awards": ["1 Award"]
+  },
+  {
+    "id": "2",
+    "user": {
+      "id": "u2",
+      "name": "Kostas",
+      "avatar": "/avatars/kostas.jpg",
+      "personalityType": "ENFP",
+      "zodiacSign": "Cancer",
+      "enneagramType": "9w1",
+      "isVerified": true
+    },
+    "content": "Y'all getting dates and relationships?!",
+    "likesCount": 245,
+    "commentsCount": 12,
+    "hasImage": true,
+    "imageUrl": "/images/meme.jpg",
+    "createdAt": "1mo",
+    "awards": []
+  },
+  {
+    "id": "3",
+    "user": {
+      "id": "u3",
+      "name": "Luna",
+      "avatar": "/avatars/luna.jpg",
+      "personalityType": "INTP",
+      "zodiacSign": "Scorpio",
+      "enneagramType": "5w4",
+      "isVerified": false
+    },
+    "content": "Peaceful for sure. I need my quiet time to recharge. Adventures are nice occasionally but not as a lifestyle.",
+    "likesCount": 187,
+    "commentsCount": 8,
+    "createdAt": "1mo",
+    "awards": []
+  },
+  {
+    "id": "4",
+    "user": {
+      "id": "u4",
+      "name": "Marcus",
+      "avatar": "/avatars/marcus.jpg",
+      "personalityType": "ESTP",
+      "zodiacSign": "Aries",
+      "enneagramType": "7w8",
+      "isVerified": true
+    },
+    "content": "Adventures all the way! Life is too short to be boring. Give me spontaneous road trips and midnight adventures! 🚗✨",
+    "likesCount": 156,
+    "commentsCount": 15,
+    "createdAt": "2mo",
+    "awards": []
+  },
+  {
+    "id": "5",
+    "user": {
+      "id": "u5",
+      "name": "Sophie",
+      "avatar": "/avatars/sophie.jpg",
+      "personalityType": "ISFJ",
+      "zodiacSign": "Virgo",
+      "enneagramType": "6w5",
+      "isVerified": false
+    },
+    "content": "Why not both? 🤷‍♀️ Find someone who can enjoy a quiet evening at home AND surprise you with a spontaneous weekend getaway.",
+    "likesCount": 234,
+    "commentsCount": 28,
+    "createdAt": "2mo",
+    "awards": ["2 Awards"]
+  },
+  {
+    "id": "6",
+    "user": {
+      "id": "u6",
+      "name": "Jake",
+      "avatar": "/avatars/jake.jpg",
+      "personalityType": "ENTJ",
+      "zodiacSign": "Leo",
+      "enneagramType": "8w7",
+      "isVerified": true
+    },
+    "content": "Peace is underrated. After a hectic work life, coming home to a calm and loving partner is everything. 🏠❤️",
+    "likesCount": 312,
+    "commentsCount": 42,
+    "createdAt": "2mo",
+    "awards": ["1 Award"]
+  },
+  {
+    "id": "7",
+    "user": {
+      "id": "u7",
+      "name": "Aria",
+      "avatar": "/avatars/aria.jpg",
+      "personalityType": "ENFJ",
+      "zodiacSign": "Libra",
+      "enneagramType": "3w2",
+      "isVerified": false
+    },
+    "content": "Adventures create memories, peace creates stability. You need both for a lasting relationship! Balance is key 🔑",
+    "likesCount": 189,
+    "commentsCount": 21,
+    "createdAt": "3mo",
+    "awards": []
+  },
+  {
+    "id": "8",
+    "user": {
+      "id": "u8",
+      "name": "Ryan",
+      "avatar": "/avatars/ryan.jpg",
+      "personalityType": "ISTP",
+      "zodiacSign": "Capricorn",
+      "enneagramType": "5w6",
+      "isVerified": true
+    },
+    "content": "Peaceful. 100%. I've had enough drama in past relationships. Give me boring and stable any day.",
+    "likesCount": 276,
+    "commentsCount": 35,
+    "createdAt": "3mo",
+    "awards": []
+  },
+  {
+    "id": "9",
+    "user": {
+      "id": "u9",
+      "name": "Emma",
+      "avatar": "/avatars/emma.jpg",
+      "personalityType": "INFP",
+      "zodiacSign": "Pisces",
+      "enneagramType": "4w5",
+      "isVerified": false
+    },
+    "content": "I used to crave adventure, but now I realize the greatest adventure is growing old with someone who truly understands you. 🌸",
+    "likesCount": 421,
+    "commentsCount": 56,
+    "createdAt": "3mo",
+    "awards": ["3 Awards"]
+  },
+  {
+    "id": "10",
+    "user": {
+      "id": "u10",
+      "name": "Daniel",
+      "avatar": "/avatars/daniel.jpg",
+      "personalityType": "ESFP",
+      "zodiacSign": "Sagittarius",
+      "enneagramType": "7w6",
+      "isVerified": true
+    },
+    "content": "Adventure! Life should be exciting! If your relationship feels boring, that's a red flag 🚩",
+    "likesCount": 143,
+    "commentsCount": 67,
+    "createdAt": "4mo",
+    "awards": []
+  }
+]

@@ -1,0 +1,10 @@
+{
+  "id": "currentUser",
+  "name": "Soul",
+  "avatar": "/avatars/soul.png",
+  "personalityType": "INFP",
+  "zodiacSign": "Gemini",
+  "enneagramType": "4w5",
+  "isVerified": true,
+  "coins": 210
+}

@@ -1,0 +1,101 @@
+[
+  { "id": "1", "name": "music", "slug": "music", "soulsCount": "26M souls" },
+  { "id": "2", "name": "movies", "slug": "movies", "soulsCount": "20M souls" },
+  { "id": "3", "name": "food", "slug": "food", "soulsCount": "14M souls" },
+  { "id": "4", "name": "gaming", "slug": "gaming", "soulsCount": "12M souls" },
+  { "id": "5", "name": "anime", "slug": "anime", "soulsCount": "8.9M souls" },
+  {
+    "id": "6",
+    "name": "animals",
+    "slug": "animals",
+    "soulsCount": "6.4M souls"
+  },
+  {
+    "id": "7",
+    "name": "outdoors",
+    "slug": "outdoors",
+    "soulsCount": "6.1M souls"
+  },
+  {
+    "id": "8",
+    "name": "technology",
+    "slug": "technology",
+    "soulsCount": "6.1M souls"
+  },
+  { "id": "9", "name": "books", "slug": "books", "soulsCount": "6M souls" },
+  { "id": "10", "name": "art", "slug": "art", "soulsCount": "5.9M souls" },
+  { "id": "11", "name": "memes", "slug": "memes", "soulsCount": "5.6M souls" },
+  {
+    "id": "12",
+    "name": "psychology",
+    "slug": "psychology",
+    "soulsCount": "5.1M souls"
+  },
+  {
+    "id": "13",
+    "name": "history",
+    "slug": "history",
+    "soulsCount": "4.3M souls"
+  },
+  {
+    "id": "14",
+    "name": "culture",
+    "slug": "culture",
+    "soulsCount": "4.2M souls"
+  },
+  {
+    "id": "15",
+    "name": "learning",
+    "slug": "learning",
+    "soulsCount": "4.2M souls"
+  },
+  {
+    "id": "16",
+    "name": "science",
+    "slug": "science",
+    "soulsCount": "3.4M souls"
+  },
+  {
+    "id": "17",
+    "name": "videos",
+    "slug": "videos",
+    "soulsCount": "3.1M souls"
+  },
+  {
+    "id": "18",
+    "name": "languages",
+    "slug": "languages",
+    "soulsCount": "2.5M souls"
+  },
+  {
+    "id": "19",
+    "name": "philosophy",
+    "slug": "philosophy",
+    "soulsCount": "2.4M souls"
+  },
+  { "id": "20", "name": "sports", "slug": "sports", "soulsCount": "2M souls" },
+  {
+    "id": "21",
+    "name": "relationshipadvice",
+    "slug": "relationshipadvice",
+    "soulsCount": "1.3M souls"
+  },
+  {
+    "id": "22",
+    "name": "fitness",
+    "slug": "fitness",
+    "soulsCount": "1.1M souls"
+  },
+  {
+    "id": "23",
+    "name": "fashion",
+    "slug": "fashion",
+    "soulsCount": "749K souls"
+  },
+  {
+    "id": "24",
+    "name": "country",
+    "slug": "country",
+    "soulsCount": "639K souls"
+  }
+]

@@ -1,0 +1,106 @@
+@import url("https://fonts.googleapis.com/css2?family=Roboto:wght@400;500;700&display=swap");
+@import "tailwindcss";
+
+@theme {
+  --color-boo-cyan: rgb(78 220 216);
+  --color-boo-cyan-hover: rgb(60 190 186);
+  --color-boo-dark: #000000;
+  --color-boo-dark-secondary: #000000;
+  --color-boo-dark-tertiary: #1a1a1a;
+  --color-boo-gray: #2a2a2a;
+  --color-boo-gray-light: #555555;
+  --color-boo-text: #e5e5e5;
+  --color-boo-text-secondary: #888888;
+  --font-family-roboto: "Roboto", sans-serif;
+  --shadow-card: 0 0 3px rgba(255, 255, 255, 0.4), 0 4px 15px rgba(0, 0, 0, 0.3);
+  --shadow-card-hover: 0 0 6px rgba(255, 255, 255, 0.5),
+    0 8px 25px rgba(0, 0, 0, 0.4);
+  --shadow-cyan: 0 0 25px rgba(78, 220, 216, 0.5),
+    0 0 50px rgba(78, 220, 216, 0.2);
+}
+
+* {
+  font-family: var(--font-family-roboto);
+}
+
+body {
+  background-color: var(--color-boo-dark);
+  color: var(--color-boo-text);
+}
+
+/* Custom scrollbar */
+::-webkit-scrollbar {
+  width: 8px;
+}
+
+::-webkit-scrollbar-track {
+  background: var(--color-boo-dark);
+}
+
+::-webkit-scrollbar-thumb {
+  background: var(--color-boo-gray);
+  border-radius: 4px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: var(--color-boo-gray-light);
+}
+
+/* Card shadow utility */
+.card-shadow {
+  box-shadow: var(--shadow-card);
+}
+
+.card-shadow-hover:hover {
+  box-shadow: var(--shadow-card-hover);
+}
+
+.shadow-cyan-glow {
+  box-shadow: var(--shadow-cyan);
+}
+
+/* Comment input focus glow */
+.comment-input-wrapper {
+  transition: box-shadow 0.2s ease-in-out;
+}
+
+.comment-input-wrapper:focus-within {
+  box-shadow: var(--shadow-cyan);
+}
+
+/* Scrollbar thin utility */
+.scrollbar-thin::-webkit-scrollbar {
+  width: 6px;
+}
+
+.scrollbar-thin::-webkit-scrollbar-track {
+  background: transparent;
+}
+
+.scrollbar-thin::-webkit-scrollbar-thumb {
+  background: var(--color-boo-gray);
+  border-radius: 3px;
+}
+
+.scrollbar-thin::-webkit-scrollbar-thumb:hover {
+  background: var(--color-boo-gray-light);
+}
+
+/* Hide scrollbar */
+.scrollbar-hidden {
+  -ms-overflow-style: none;
+  scrollbar-width: none;
+}
+
+.scrollbar-hidden::-webkit-scrollbar {
+  display: none;
+}
+
+/* Hover scale effect */
+.hover-scale {
+  transition: transform 0.2s ease-in-out, box-shadow 0.2s ease-in-out;
+}
+
+.hover-scale:hover {
+  transform: scale(1.01);
+}
